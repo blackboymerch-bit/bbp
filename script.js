@@ -54,7 +54,7 @@ function updateWhatsappLinks(total){
   const baseMessage = cart.length
     ? `Hello Blackboy Production, I want to place an order.%0A%0AItems:%0A${cart.map(item => `- ${item.name} x${item.qty} = ${formatNaira(item.price * item.qty)}`).join('%0A')}%0A%0ATotal: ${formatNaira(total)}`
     : 'Hello Blackboy Production, I want to place an order.';
-  const url = `https://wa.me/2349034567890?text=${baseMessage}`;
+  const url = `https://wa.me/+2349037945474?text=${baseMessage}`;
   checkoutBtn.href = url;
   whatsappOrderBtn.href = url;
 }

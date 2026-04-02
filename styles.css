@@ -370,3 +370,33 @@ video {
   background: rgba(28, 28, 82, 0.518);
   color: black;
 }
+/* Only affects this section */
+.bb-social-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bb-social-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #e6e9ff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+/* ICON STYLE */
+.bb-social-item i {
+  width: 28px;
+  text-align: center;
+  color: #f5e6a6;
+  font-size: 18px;
+}
+
+/* HOVER */
+.bb-social-item:hover {
+  transform: translateX(5px);
+  color: #ffffff;
+}

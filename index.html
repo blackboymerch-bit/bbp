@@ -237,7 +237,7 @@
         <p class="eyebrow">Media Showcase</p>
 
         <section class="beat-preview">
-  <h2>Beat Preview</h2>
+ <!----> <h2>Beat Preview</h2>
 <article class="product-card glass reveal delay-1" data-name="Mixing Presets Bundle"
   <section class="beat-preview">
   <h2>Beat Preview</h2>
@@ -331,13 +331,37 @@
           <p>Connect with Blackboy Production across platforms and take orders straight to WhatsApp.</p>
         </div>
 
-        <div class="social-list">
+      <!--  <div class="social-list">
           <a href="https://www.instagram.com/alimi_keyz?igsh=MWlpeWlmeW43cmo5dQ%3D%3D&utm_source=qr" target="_blank" rel="noopener">Instagram</a>
           <a href="https://www.tiktok.com/@alimikeyz?_r=1&_t=ZS-95CpK5QG1jg" target="_blank" rel="noopener">TikTok</a>
           <a href="https://youtube.com/playlist?list=PLtDGBdQl5HwfUnBG4ukjI2SP3oOLEVQ2p&si=zQIPndghpi3hbaqE" target="_blank" rel="noopener">YouTube</a>
           <a href="https://x.com/blackalimi?s=21" target="_blank" rel="noopener">X / Twitter</a>
-        </div>
+        </div>-->
+        <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<div class="bb-social-list">
 
+  <a href="https://www.instagram.com/alimi_keyz?igsh=MWlpeWlmeW43cmo5dQ%3D%3D&utm_source=qr" class="bb-social-item">
+    <i class="fab fa-instagram"></i>
+    <span>Instagram</span>
+  </a>
+
+  <a href="https://www.tiktok.com/@alimikeyz?_r=1&_t=ZS-95CpK5QG1jg" class="bb-social-item">
+    <i class="fab fa-tiktok"></i>
+    <span>TikTok</span>
+  </a>
+
+  <a href="https://youtube.com/playlist?list=PLtDGBdQl5HwfUnBG4ukjI2SP3oOLEVQ2p&si=zQIPndghpi3hbaqE" class="bb-social-item">
+    <i class="fab fa-youtube"></i>
+    <span>YouTube</span>
+  </a>
+
+  <a href="https://x.com/blackalimi?s=21" class="bb-social-item">
+    <i class="fab fa-x-twitter"></i>
+    <span>X / Twitter</span>
+  </a>
+
+</div>
         <div class="contact-actions">
           <a class="btn btn-primary" id="whatsappOrderBtn" href="https://wa.me/+2349037945474?text=Hello%20Blackboy%20Production%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order via WhatsApp</a>
           <a class="btn btn-secondary" href="mailto:blackboyalimi@gmail.com">Email us</a>
@@ -361,6 +385,20 @@
       </div>
       <a id="checkoutBtn" class="btn btn-primary full" href="https://wa.me/+2349037945474?text=Hello%20Blackboy%20Production%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Checkout on WhatsApp</a>
     </div>
+
+  <script id="nxyu1w">
+const allAudios = document.querySelectorAll("audio");
+
+allAudios.forEach(audio => {
+  audio.addEventListener("play", () => {
+    allAudios.forEach(other => {
+      if (other !== audio) {
+        other.pause();
+      }
+    });
+  });
+});
+</script>
   </aside>
 
   <script src="script.js"></script>
@@ -378,6 +416,7 @@
       btn.textContent = "🔊 Mute";
     }
   });
+  
 </script>
 </body>
 </html>
